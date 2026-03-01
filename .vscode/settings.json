@@ -1,0 +1,7 @@
+{
+    "workbench.editorAssociations": {
+        "*.xls": "cweijan.vscode-office",
+        "*.xlsx": "cweijan.vscode-office",
+        "*.csv": "cweijan.vscode-office"
+    }
+}
